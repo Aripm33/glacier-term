@@ -1,0 +1,10 @@
+Taruh file di folder ini dengan nama berikut (png, jpg, webp, atau svg):
+
+logo     -> logo di navbar
+home     -> foto utama
+about    -> latar About us
+music    -> latar Music Style
+contact  -> latar Media & Contact
+gallery/ -> semua foto galeri (nama bebas)
+
+Contoh: home.jpg, logo.png
